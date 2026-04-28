@@ -1,0 +1,9 @@
+ID,Code,Name,CreditHours,WeightAssign,WeightQuiz,WeightMid,WeightFinal
+1,CS101,Programming Fundamentals,3,20,10,30,40
+2,CS102,Object Oriented Programming,3,15,10,35,40
+3,CS201,Data Structures,3,20,10,30,40
+4,CS301,Database Systems,3,25,10,25,40
+5,CS401,Operating Systems,3,20,10,30,40
+6,SE101,Software Engineering,3,25,10,25,40
+7,EE101,Circuit Analysis,3,20,10,30,40
+8,IT101,Web Development,3,25,10,25,40
